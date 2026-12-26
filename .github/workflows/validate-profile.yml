@@ -1,0 +1,30 @@
+name: Validate profile synchronization
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/sync_profile.py'
+      - 'tests/**'
+      - '.github/workflows/validate-profile.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/sync_profile.py'
+      - 'tests/**'
+      - '.github/workflows/validate-profile.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out proposed changes
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run offline regression tests
+        run: python3 -m unittest discover -s tests -v
