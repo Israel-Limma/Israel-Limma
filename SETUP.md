@@ -19,7 +19,7 @@ Open the repository's **Actions** tab, choose **Generate contribution snake**, a
 
 ## Customize
 
-- Replace the generic Credly and Microsoft Learn platforms with verified public credential-profile links when available.
+- Credly links to Israel Limma's public badge wallet (https://www.credly.com/users/israel-limma/badges/credly). Replace the generic Microsoft Learn link with a verified public profile URL when available.
 - Update the technology stack and learning modules as real experience grows; identify planned vs. completed work honestly.
 - The six module rings start at a manually chosen 5% baseline, not an assessed skill score. Increase the corresponding labeled percentage and arc in `assets/learning-modules.svg` and its embedded copy `assets/command-center.svg` only as the operator reports real progress; update the accessible descriptions and README alt text as well. The ring arc's first dash length is `2 × π × 29 × percentage / 100` SVG units.
 - Add cards linking to real public projects as you build them, without publishing restricted workplace details.
