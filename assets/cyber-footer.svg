@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="113" viewBox="0 0 1100 113" role="img" aria-labelledby="title desc">
+<title id="title">IL-CYBER footer</title><desc id="desc">Learn. Hack ethically. Defend. Investigate. System evolution in progress.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1d2e"/><stop offset=".7" stop-color="#050d17"/><stop offset="1" stop-color="#030911"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102335"/><stop offset="1" stop-color="#07121e"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#2b6583" stroke-width=".6" fill="none" opacity=".2"/></pattern>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1100" height="113" rx="14" fill="url(#bg)"/>
+<rect x="1" y="1" width="1098" height="111" rx="13" fill="url(#grid)" stroke="#244e64"/>
+<text x="550" y="49" font-size="22" fill="#e5f6ff" font-weight="bold" font-family="monospace" text-anchor="middle" letter-spacing="1">LEARN. HACK ETHICALLY. DEFEND. INVESTIGATE.</text><text x="550" y="77" font-size="12" fill="#51dfff" font-weight="normal" font-family="monospace" text-anchor="middle" letter-spacing="3">SYSTEM EVOLUTION IN PROGRESS</text><path d="M35 95H1065" stroke="#244e64" stroke-width="1.5"/><rect x="35" y="93" width="90" height="4" fill="#54e9ff" opacity=".85" filter="url(#glow)"><animate attributeName="x" values="35;975;35" dur="10s" repeatCount="indefinite"/></rect>
+</svg>

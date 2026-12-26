@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="218" viewBox="0 0 1100 218" role="img" aria-labelledby="title desc">
+<title id="title">Contribution activity pending</title><desc id="desc">The contribution feed awaits its first real GitHub Actions update.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1d2e"/><stop offset=".7" stop-color="#050d17"/><stop offset="1" stop-color="#030911"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102335"/><stop offset="1" stop-color="#07121e"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#2b6583" stroke-width=".6" fill="none" opacity=".2"/></pattern>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1100" height="218" rx="14" fill="url(#bg)"/>
+<rect x="1" y="1" width="1098" height="216" rx="13" fill="url(#grid)" stroke="#244e64"/>
+<text x="28" y="38" font-size="15" fill="#51dfff" font-weight="bold" font-family="monospace" letter-spacing="2">CONTRIBUTION ACTIVITY</text><text x="550" y="105" font-size="25" fill="#e5f6ff" font-weight="bold" font-family="sans-serif" text-anchor="middle">Contribution feed awaiting first update</text><text x="550" y="136" font-size="15" fill="#91b1c1" font-weight="normal" font-family="sans-serif" text-anchor="middle">Run the Generate contribution snake workflow in GitHub Actions.</text><rect x="375" y="165" width="350" height="3" fill="#163449" rx="1.5"/><rect x="375" y="165" width="75" height="3" rx="1.5" fill="#4edfff"><animate attributeName="x" values="375;650;375" dur="5s" repeatCount="indefinite"/></rect>
+</svg>
