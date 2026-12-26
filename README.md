@@ -1,6 +1,6 @@
 <div align="center">
 <img src="assets/hologram-header.svg" alt="Israel Limma in Roman-style blue holographic lettering, rotating around a circular projection platform" width="100%">
-<img src="assets/command-center.svg" alt="IL-CYBER Cyber Intelligence System. Aspiring cybersecurity architect, Information Technology student at BYU–Hawaii, expected graduation Fall 2028. Campus Security IT Specialist and Marketing minor. Learning roadmap: red, blue and purple teams, digital forensics, OSINT, reverse engineering, university education, Microsoft Learn and LinkedIn Learning. Authorized labs only." width="100%">
+<img src="assets/command-center.svg" alt="IL-CYBER Cyber Intelligence System. Aspiring cybersecurity architect, Information Technology student at BYU–Hawaii, expected graduation Fall 2028. Campus Security IT Specialist and Marketing minor. Learning roadmap: red, blue and purple teams, digital forensics, OSINT and reverse engineering (each with an initial 5% manual learning baseline, not assessed proficiency); university education, Microsoft Learn and LinkedIn Learning. Authorized labs only." width="100%">
 <a href="https://www.credly.com/"><img src="assets/credential-credly.svg" alt="AWS and Red Hat credential platform — Credly" width="49%"></a>
 <a href="https://learn.microsoft.com/"><img src="assets/credential-microsoft.svg" alt="Microsoft Learn learning platform" width="49%"></a>
 <a href="https://www.linkedin.com/in/israel-limma-387b34355"><img src="assets/credential-linkedin.svg" alt="Israel Limma on LinkedIn" width="49%"></a>
