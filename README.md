@@ -7,12 +7,12 @@
 <a href="https://github.com/Israel-Limma"><img src="assets/credential-github.svg" alt="Israel-Limma on GitHub" width="49%"></a>
 <!-- IL-CYBER:START:BADGES -->
 <img src="assets/achievements-header.svg" alt="Earned credentials and achievements — public Credly badges" width="100%">
-<a href="https://www.credly.com/badges/6f72fc01-a804-45b5-a914-af1c210b3244"><img src="assets/achievement-aws-cloud.svg" alt="AWS Academy Graduate - Cloud Foundations - Training Badge — issued Jun 25, 2025. View public Credly badge." width="49%"></a>
-<a href="https://www.credly.com/badges/439dbdde-2a80-4e2b-89d8-3d7ca6b8c4e5"><img src="assets/achievement-redhat-rh124.svg" alt="Red Hat System Administration I (RH124 - RHA) - Ver. 10 — issued Jan 22, 2026. View public Credly badge." width="49%"></a>
-<a href="https://www.credly.com/badges/9299676f-6615-4818-a15b-df44b957e670"><img src="assets/achievement-aws-data.svg" alt="AWS Academy Graduate - Data Engineering - Training Badge — issued Oct 8, 2026. View public Credly badge." width="49%"></a>
-<a href="https://www.credly.com/badges/f763de6d-d94e-4545-8f31-239f0129561c"><img src="assets/achievement-redhat-rh134.svg" alt="Red Hat System Administration II (RH134 - RHA) - Ver. 10 — issued Sep 4, 2026. View public Credly badge." width="49%"></a>
-<a href="https://www.credly.com/badges/9d199b4d-85a9-4e97-8b1f-cdc2241ae2b2"><img src="assets/achievement-aws-ml.svg" alt="AWS Academy Graduate - Machine Learning Foundations - Training Badge — issued Nov 12, 2026. View public Credly badge." width="49%"></a>
-<a href="https://www.credly.com/badges/872be29e-7bf6-472b-8b7f-f16e3b28be07"><img src="assets/achievement-redhat-do180.svg" alt="Red Hat OpenShift Administration I: Operating a Production Cluster (DO180 - RHA) - Ver. 4.22 — issued Dec 1, 2026. View public Credly badge." width="49%"></a>
+<a href="https://www.credly.com/badges/6f72fc01-a804-45b5-a914-af1c210b3244"><img src="assets/achievement-aws-cloud.svg" alt="AWS Academy Graduate - Cloud Foundations - Training Badge — 2025-06-25. View public Credly badge." width="49%"></a>
+<a href="https://www.credly.com/badges/439dbdde-2a80-4e2b-89d8-3d7ca6b8c4e5"><img src="assets/achievement-redhat-rh124.svg" alt="Red Hat System Administration I (RH124 - RHA) - Ver. 10 — 2026-01-22. View public Credly badge." width="49%"></a>
+<a href="https://www.credly.com/badges/9299676f-6615-4818-a15b-df44b957e670"><img src="assets/achievement-aws-data.svg" alt="AWS Academy Graduate - Data Engineering - Training Badge — 2026-10-08. View public Credly badge." width="49%"></a>
+<a href="https://www.credly.com/badges/f763de6d-d94e-4545-8f31-239f0129561c"><img src="assets/achievement-redhat-rh134.svg" alt="Red Hat System Administration II (RH134 - RHA) - Ver. 10 — 2026-09-04. View public Credly badge." width="49%"></a>
+<a href="https://www.credly.com/badges/9d199b4d-85a9-4e97-8b1f-cdc2241ae2b2"><img src="assets/achievement-aws-ml.svg" alt="AWS Academy Graduate - Machine Learning Foundations - Training Badge — 2026-11-12. View public Credly badge." width="49%"></a>
+<a href="https://www.credly.com/badges/872be29e-7bf6-472b-8b7f-f16e3b28be07"><img src="assets/achievement-redhat-do180.svg" alt="Red Hat OpenShift Administration I: Operating a Production Cluster (DO180 - RHA) - Ver. 4.22 — 2026-12-01. View public Credly badge." width="49%"></a>
 <!-- IL-CYBER:END:BADGES -->
 <img src="assets/technical-stack.svg" alt="Technologies studied or used in coursework and authorized labs: AWS, Red Hat, Linux, Windows, PowerShell, Bash, Python, Docker, Git, GitHub. Additional practice: SQL, network scanning, Active Directory and GPO, and digital forensics." width="100%">
 <!-- IL-CYBER:START:PROJECTS -->
