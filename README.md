@@ -14,8 +14,7 @@
 <a href="https://www.credly.com/badges/872be29e-7bf6-472b-8b7f-f16e3b28be07"><img src="assets/achievement-redhat-do180.svg" alt="Red Hat OpenShift Administration I: Operating a Production Cluster (DO180 - RHA) - Ver. 4.22 — issued Dec 1, 2026. View public Credly badge." width="49%"></a>
 <img src="assets/technical-stack.svg" alt="Technologies studied or used in coursework and authorized labs: AWS, Red Hat, Linux, Windows, PowerShell, Bash, Python, Docker, Git, GitHub. Additional practice: SQL, network scanning, Active Directory and GPO, and digital forensics." width="100%">
 <img src="assets/project-showcase-header.svg" alt="Featured public projects" width="100%">
-<a href="https://github.com/Israel-Limma/Israel-Limma"><img src="assets/project-ilcyber.svg" alt="IL-CYBER live profile project, animated cybersecurity command center, SVG, Python, GitHub Actions" width="49%"></a>
-<a href="https://github.com/Israel-Limma/IsraelRobhin"><img src="assets/project-portfolio.svg" alt="Professional portfolio starter repository" width="49%"></a>
+<a href="https://github.com/Israel-Limma/Israel-Limma"><img src="assets/project-ilcyber.svg" alt="IL-CYBER live profile project, animated cybersecurity command center, SVG, Python, GitHub Actions" width="100%"></a>
 <img src="assets/github-stats.svg" alt="GitHub public profile statistics, scheduled daily update" width="100%">
 <img src="assets/contribution-snake.svg" alt="An animated cyan snake traverses the GitHub contribution calendar" width="100%">
 <a href="https://github.com/Israel-Limma?tab=repositories"><img src="assets/browse-repositories.svg" alt="Browse my repositories" width="100%"></a>

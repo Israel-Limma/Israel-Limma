@@ -9,7 +9,7 @@ This is the live GitHub profile README repository for **Israel-Limma**. GitHub d
 - `assets/credential-*.svg`: clickable credential and social links.
 - `assets/achievements-header.svg` and `assets/achievement-*.svg`: six unique earned training badges from the public Credly wallet, with individual links and issue dates. Duplicate RH124 entries are displayed once. These are course/training badges, not claims of passing separate professional certification exams.
 - `assets/technical-stack.svg`: technologies studied or used in coursework and authorized labs; not a certification or proficiency claim. The embedded Skill Icons artwork is MIT-licensed; see `assets/skill-icons-LICENSE.txt`.
-- `assets/project-showcase-header.svg` and `assets/project-*.svg`: public repository showcase cards; the professional portfolio is labeled as a starter repository.
+- `assets/project-showcase-header.svg` and `assets/project-ilcyber.svg`: showcase the live IL-CYBER profile project. The default portfolio repository is not featured.
 - `assets/github-stats.svg`: public repository, star, follower, and contribution counts.
 - `assets/contribution-snake.svg`: calendar data and animated cyan snake.
 - `assets/browse-repositories.svg` and `assets/cyber-footer.svg`: repository access and closing panel.
