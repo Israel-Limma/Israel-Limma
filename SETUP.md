@@ -46,11 +46,11 @@ No software installation is necessary if you use GitHub's website. Use **Add fil
 
 The workflow is scheduled daily and uses the built-in GitHub Actions token; no personal access token is included or needed for the intended public contribution query. It needs permission to write contents of this repository. If the workflow reports a permission error, check repository **Settings > Actions > General > Workflow permissions** and organizational restrictions. Do not make a private token public or paste one into the README. If branch protection prevents direct automated commits, adjust the workflow to use an authorized branch or review process.
 
-The initial contribution graphic intentionally says the feed is awaiting its first update. It never displays fabricated contribution history. The automated workflow has been validated locally with a synthetic fixture, not run in the live repository.
+The initial contribution graphic intentionally says the feed is awaiting its first update. It never displays fabricated contribution history. The workflow was validated locally and its first manually dispatched run completed successfully in this repository.
 
 ## 4. Customize your profile
 
-- Replace the generic Credly, Microsoft Learn, and LinkedIn links in README.md with your own verified public URLs.
+- Replace the generic Credly and Microsoft Learn links in README.md with your own verified public URLs. Your verified LinkedIn profile link is already included.
 - The profile currently states that your minor is Marketing. If you also want another declared minor displayed, update the operator panel and its alt text accordingly.
 - Update the planned modules to reflect actual learning progress. Avoid claiming proficiency or credentials you have not earned.
 - If a browser or GitHub renderer doesn't animate an SVG, it will still show a static circular hologram and the starting frame of the panels.
