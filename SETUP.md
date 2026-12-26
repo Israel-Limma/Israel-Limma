@@ -22,7 +22,7 @@ README.md
 SETUP.md
 assets/
     hologram-header.svg
-    operator-intelligence.svg
+    command-center.svg\n    credential-credly.svg\n    credential-microsoft.svg\n    credential-linkedin.svg\n    credential-github.svg\n    browse-repositories.svg\n    operator-intelligence.svg
     learning-modules.svg
     knowledge-acquisition.svg
     contribution-snake.svg
@@ -54,7 +54,7 @@ The initial contribution graphic intentionally says the feed is awaiting its fir
 - The profile currently states that your minor is Marketing. If you also want another declared minor displayed, update the operator panel and its alt text accordingly.
 - Update the planned modules to reflect actual learning progress. Avoid claiming proficiency or credentials you have not earned.
 - If a browser or GitHub renderer doesn't animate an SVG, it will still show a static circular hologram and the starting frame of the panels.
-- GitHub may restrict the layout of a README; these graphics do not use JavaScript, remote scripts, external fonts, or external image assets. The header's Roman lettering is vectorized so it is independent of installed fonts.
+- GitHub may restrict the layout of a README; these graphics do not use JavaScript, remote scripts, external fonts, or external image assets. The dark command-center graphic and credential cards remain dark regardless of the visitor's theme. The header's Roman lettering is vectorized so it is independent of installed fonts.
 
 ## 5. Preview
 
