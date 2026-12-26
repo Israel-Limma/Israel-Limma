@@ -34,14 +34,27 @@ jobs:
           GITHUB_LOGIN: ${{ github.repository_owner }}
         run: python3 scripts/generate_profile_stats.py --output assets/github-stats.svg
 
-      - name: Save updated SVGs
+      - name: Sync public Credly achievements
+        continue-on-error: true
+        env:
+          CREDLY_USER: israel-limma
+        run: python3 scripts/sync_profile.py badges
+
+      - name: Sync selected public projects
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_LOGIN: ${{ github.repository_owner }}
+        run: python3 scripts/sync_profile.py projects
+
+      - name: Save updated profile data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contribution-snake.svg assets/github-stats.svg
+          git add README.md assets/
           if git diff --cached --quiet; then
-            echo "Profile activity graphics are unchanged."
+            echo "Public profile data is unchanged."
           else
-            git commit -m "Update contribution animation and profile statistics"
+            git commit -m "Refresh public IL-CYBER profile data"
             git push origin HEAD
           fi
