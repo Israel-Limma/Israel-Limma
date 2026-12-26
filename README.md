@@ -34,10 +34,10 @@ These modules represent my learning roadmap, not claims of professional expertis
 | :--- | :--- |
 | AWS / Red Hat — Credly | [Credential platform](https://www.credly.com/) |
 | Microsoft Learn | [Learning platform](https://learn.microsoft.com/) |
-| LinkedIn | [Professional platform](https://www.linkedin.com/) |
+| LinkedIn | [Israel Limma — LinkedIn](https://www.linkedin.com/in/israel-limma-387b34355) |
 | GitHub | [Israel-Limma](https://github.com/Israel-Limma) |
 
-<!-- Replace the first three platform URLs with your verified public profiles when available. -->
+<!-- Replace the Credly and Microsoft Learn platform URLs with your verified public profiles when available. -->
 
 ## Contribution activity
 
