@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="139" viewBox="0 0 540 139" role="img" aria-labelledby="title description">
+<title id="title">Red Hat System Administration I (RH124 - RHA) - Ver. 10</title><desc id="description">Red Hat System Administration I (RH124 - RHA) - Ver. 10. Issued to Israel Limma on Jan 22, 2026. Training credential, not a professional certification exam. Click to open the Credly badge.</desc>
+<defs><linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c253a"/><stop offset=".6" stop-color="#081521"/><stop offset="1" stop-color="#030a12"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#2c5a72" stroke-width=".55" fill="none" opacity=".24"/></pattern></defs>
+<rect width="540" height="139" rx="12" fill="url(#shell)"/><rect x="1" y="1" width="538" height="137" rx="11" fill="url(#grid)" stroke="#28516c"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 256 256" fill="none" x="23" y="25">
+<g clip-path="url(#ic1-clip0_33_883)">
+<path d="M196 0H60C26.8629 0 0 26.8629 0 60V196C0 229.137 26.8629 256 60 256H196C229.137 256 256 229.137 256 196V60C256 26.8629 229.137 0 196 0Z" fill="#242938" />
+<g clip-path="url(#ic1-clip1_33_883)">
+<path d="M156.485 137.52C167.86 137.52 184.332 135.152 184.332 121.579C184.331 120.54 184.24 119.504 184.059 118.481L177.325 88.9664C175.778 82.4986 174.412 79.4924 163.037 73.8445C154.21 69.2897 135.008 61.9109 129.275 61.9109C123.905 61.9109 122.358 68.7431 116.079 68.7431C109.982 68.7431 105.523 63.6417 99.7895 63.6417C94.3293 63.6417 90.7801 67.3766 88.05 75.0287C88.05 75.0287 80.4057 96.6184 79.4047 99.8068C79.2543 100.371 79.1929 100.955 79.2227 101.538C79.1317 109.918 112.166 137.429 156.485 137.52ZM186.061 127.136C187.608 134.605 187.608 135.425 187.608 136.336C187.608 149.09 173.32 156.195 154.483 156.195C111.893 156.195 74.6725 131.235 74.6725 114.747C74.6683 112.46 75.1329 110.196 76.0376 108.097C60.7489 108.825 40.9102 111.558 40.9102 129.049C40.9102 157.744 108.799 193.089 162.491 193.089C203.716 193.089 214.09 174.414 214.09 159.657C214.09 148.088 204.08 134.97 186.061 127.136Z" fill="#EE0000" />
+<path d="M186.061 127.136C187.608 134.606 187.608 135.425 187.608 136.336C187.608 149.09 173.32 156.195 154.483 156.195C111.893 156.195 74.6724 131.235 74.6724 114.747C74.6682 112.46 75.1328 110.196 76.0374 108.097L79.4046 99.8069C79.2542 100.371 79.1928 100.955 79.2226 101.538C79.2226 109.919 112.257 137.429 156.485 137.429C167.86 137.429 184.332 135.061 184.332 121.488C184.331 120.449 184.24 119.413 184.059 118.39L186.061 127.136Z" fill="black" />
+</g>
+</g>
+<defs>
+<clipPath id="ic1-clip0_33_883">
+<rect width="256" height="256" fill="white" />
+</clipPath>
+<clipPath id="ic1-clip1_33_883">
+<rect width="175" height="133" fill="white" transform="translate(40 61)" />
+</clipPath>
+</defs>
+</svg>
+<rect x="12" y="12" width="3" height="115" rx="1.5" fill="#ff788a"/>
+<text x="99" y="33" font-family="monospace" font-size="14" letter-spacing=".7" font-weight="bold" fill="#ff788a">RED HAT ACADEMY</text>
+<text x="99" y="62" font-family="sans-serif" font-size="21" font-weight="bold" fill="#e5f6ff">System Administration I</text>
+<text x="99" y="85" font-family="sans-serif" font-size="14" fill="#9fbdce">RH124 · RHA · Version 10</text>
+<path d="M23 101H515" stroke="#24485d"/>
+<text x="26" y="124" font-family="monospace" font-size="13" fill="#a5c4d7">ISSUED JAN 22, 2026</text>
+<text x="474" y="124" text-anchor="end" font-family="monospace" font-size="13" font-weight="bold" fill="#69e2ff">VIEW BADGE</text>
+<path d="M491 125L511 106M497 106H511V120" fill="none" stroke="#69e2ff" stroke-width="2" stroke-linecap="round"/></svg>
