@@ -24,6 +24,20 @@ Open the repository's **Actions** tab, choose **Generate contribution snake**, a
 - **Projects:** In a public repository you own, edit its About section and add the GitHub topic `il-cyber-featured`. At the next successful refresh a card links to that repository. Remove the topic to remove the card. The profile repository remains featured; untagged or private repositories are excluded. Use this topic only for projects you deliberately want to showcase.
 - The script refreshes only the BADGES and PROJECTS blocks between the IL-CYBER README markers; do not remove those markers. The rest of the design stays intact. Previously public credentials or projects can remain in Git history; removing a card does not erase historic commits.
 
+## Validate changes before publishing
+
+From a local checkout of this repository, run:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+The tests use synthetic fixture data and do not contact GitHub or Credly, so no token or account credentials are needed. They check public badge deduplication, project selection, generated SVG validity, and that invalid feeds do not erase the previously published README.
+
+The **Validate profile synchronization** workflow runs these checks automatically when relevant code, tests, or workflow configuration changes. Open the Actions tab to view the outcome or run the workflow manually. It uses read-only repository permissions and does not publish changes. This is separate from the daily contribution and credential refresh.
+
+If you find a privacy or security concern, follow [SECURITY.md](SECURITY.md). Do not post credentials, non-public project data, or workplace records in an issue.
+
 ## Customize
 
 - Credly links to Israel Limma's public badge wallet (https://www.credly.com/users/israel-limma/badges/credly). Replace the generic Microsoft Learn link with a verified public profile URL when available.
