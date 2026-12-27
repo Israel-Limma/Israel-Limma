@@ -31,7 +31,7 @@ The Microsoft Learn section in `README.md` is a manually maintained snapshot, se
 1. Confirm the completion and module title in the personal Microsoft Learn achievement record.
 2. Open the official module or its learning path and inspect its displayed badge image. Copy the exact HTTPS image URL; filenames are not always identical to module titles.
 3. In the `MICROSOFT-LEARN` marker block, add an image at width 64 before the matching module title, using the existing two-column table markup. Keep the achievement-record link and assessment status accurate.
-4. Update the displayed count and last-reviewed date. Check the rendered GitHub README for every badge image, including both columns, and verify the profile link. If an image cannot be verified, leave the title visible rather than using a guessed or unrelated badge.
+4. Update the displayed count and last-reviewed date. Check the rendered GitHub README for every badge image, including both columns, and verify the profile link. If the official image cannot be verified, keep the last verified snapshot unchanged until the correct artwork is found; never use a guessed or unrelated badge. Run the offline regression suite before merging: `python3 -m unittest discover -s tests -v`. The Microsoft Learn test checks the displayed count, unique module titles, one official image per module, and achievement-record links. It does not check remote image availability, so inspect the rendered README as well.
 
 For the introductory cybersecurity modules, the [official learning path](https://learn.microsoft.com/en-us/training/paths/describe-basic-concepts-of-cybersecurity/) displays the matching Microsoft artwork. Do not confuse module badges with professional certifications.
 
