@@ -3,12 +3,14 @@ name: Validate profile synchronization
 on:
   pull_request:
     paths:
+      - 'README.md'
       - 'scripts/sync_profile.py'
       - 'tests/**'
       - '.github/workflows/validate-profile.yml'
   push:
     branches: [main]
     paths:
+      - 'README.md'
       - 'scripts/sync_profile.py'
       - 'tests/**'
       - '.github/workflows/validate-profile.yml'
