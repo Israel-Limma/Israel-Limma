@@ -24,6 +24,17 @@ Open the repository's **Actions** tab, choose **Generate contribution snake**, a
 - **Projects:** In a public repository you own, edit its About section and add the GitHub topic `il-cyber-featured`. At the next successful refresh a card links to that repository. Remove the topic to remove the card. The profile repository remains featured; untagged or private repositories are excluded. Use this topic only for projects you deliberately want to showcase.
 - The script refreshes only the BADGES and PROJECTS blocks between the IL-CYBER README markers; do not remove those markers. The rest of the design stays intact. Previously public credentials or projects can remain in Git history; removing a card does not erase historic commits.
 
+### Maintain Microsoft Learn badges
+
+The Microsoft Learn section in `README.md` is a manually maintained snapshot, separate from the automatic Credly and project refresh. Only add modules that have actually been completed.
+
+1. Confirm the completion and module title in the personal Microsoft Learn achievement record.
+2. Open the official module or its learning path and inspect its displayed badge image. Copy the exact HTTPS image URL; filenames are not always identical to module titles.
+3. In the `MICROSOFT-LEARN` marker block, add an image at width 64 before the matching module title, using the existing two-column table markup. Keep the achievement-record link and assessment status accurate.
+4. Update the displayed count and last-reviewed date. Check the rendered GitHub README for every badge image, including both columns, and verify the profile link. If an image cannot be verified, leave the title visible rather than using a guessed or unrelated badge.
+
+For the introductory cybersecurity modules, the [official learning path](https://learn.microsoft.com/en-us/training/paths/describe-basic-concepts-of-cybersecurity/) displays the matching Microsoft artwork. Do not confuse module badges with professional certifications.
+
 ## Validate changes before publishing
 
 From a local checkout of this repository, run:
@@ -40,7 +51,7 @@ If you find a privacy or security concern, follow [SECURITY.md](SECURITY.md). Do
 
 ## Customize
 
-- Credly links to Israel Limma's public badge wallet (https://www.credly.com/users/israel-limma/badges/credly). Replace the generic Microsoft Learn link with a verified public profile URL when available.
+- Credly links to Israel Limma's public badge wallet (https://www.credly.com/users/israel-limma/badges/credly). Microsoft Learn links to the personal [achievement record](https://learn.microsoft.com/en-us/users/israellimma-3540/achievements).
 - Update the technology stack and learning modules as real experience grows; identify planned vs. completed work honestly.
 - The six module rings start at a manually chosen 5% baseline, not an assessed skill score. Increase the corresponding labeled percentage and arc in `assets/learning-modules.svg` and its embedded copy `assets/command-center.svg` only as the operator reports real progress; update the accessible descriptions and README alt text as well. The ring arc's first dash length is `2 × π × 29 × percentage / 100` SVG units.
 - Feature real public projects using the topic described above, without publishing restricted workplace details.
